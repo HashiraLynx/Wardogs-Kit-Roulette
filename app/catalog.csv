@@ -1,0 +1,199 @@
+category,name,price,group,compatible,units,enabled
+Primary,Faction starter rifle,0,Assault,5.56x45mm,1,yes
+Primary,AK74,800,Assault,5.45x39mm,1,yes
+Primary,T-21,1200,Assault,5.56x45mm,1,yes
+Primary,M4,2800,Assault,5.56x45mm,1,yes
+Primary,Galil,2000,Assault,5.56x45mm,1,yes
+Primary,TCX-SPR,3200,Assault,7.62x39mm,1,yes
+Primary,FAL,6000,Assault,308 Win,1,yes
+Primary,AMP-9,1375,SMG,9x19mm,1,yes
+Primary,MP5,1800,SMG,9x19mm,1,yes
+Primary,PP-19 Bizon,1000,SMG,9x19mm,1,yes
+Primary,PP-19 Vityaz,1200,SMG,9x19mm,1,yes
+Primary,Super-45,5600,SMG,45 ACP,1,yes
+Primary,M500,1200,Shotgun,12 gauge,1,yes
+Primary,MP43,400,Shotgun,12 gauge,1,yes
+Primary,SKS,2400,Internal,7.62x39mm,1,yes
+Primary,SVD,4800,Marksman,7.62x54mm,1,yes
+Primary,MK22,6400,Marksman,308 Win,1,yes
+Primary,M14,7400,Marksman,308 Win,1,yes
+Primary,Mosin Nagant,4500,Internal marksman,7.62x54mm,1,yes
+Primary,Scout Rifle TD,1200,Internal marksman,5.56x45mm,1,yes
+Primary,BMR-308,6250,Marksman,308 Win,1,yes
+Sidearm,GGX 17,200,Pistol,9x19mm,1,yes
+Sidearm,GGX 18,1000,Pistol,9x19mm,1,yes
+Sidearm,M1911,300,Pistol,45 ACP,1,yes
+Sidearm,Deagle,750,Pistol,50 AE,1,yes
+Sidearm,Judge,250,Pistol (internal),45 Colt,1,yes
+Magazine,AK74 30 RND Magazine,35,,AK74,30,yes
+Magazine,AK74 60 RND Magazine,150,,AK74,60,yes
+Magazine,AK74 75 RND Drum Magazine,200,,AK74,75,yes
+Magazine,AMP-9 15 RND Magazine,30,,AMP-9,15,yes
+Magazine,AMP-9 20 RND Magazine,70,,AMP-9,20,yes
+Magazine,AMP-9 30 RND Magazine,100,,AMP-9,30,yes
+Magazine,AMP-9 50 RND Drum Magazine,180,,AMP-9,50,yes
+Magazine,AMR 50 10 RND Magazine,30,,AMR 50,10,yes
+Magazine,AMR 50 5 RND Magazine,15,,AMR 50,5,yes
+Magazine,Deagle 7 RND Magazine,50,,Deagle,7,yes
+Magazine,Evo-3 Ultra 50 RND Box,110,,Evo-3 Ultra,50,yes
+Magazine,FAL 10 RND Magazine,60,,BMR-308;FAL,10,yes
+Magazine,FAL 20 RND Magazine,150,,BMR-308;FAL,20,yes
+Magazine,FAL 30 RND Magazine,250,,BMR-308;FAL,30,yes
+Magazine,Galil 35 RND Magazine,60,,Galil,35,yes
+Magazine,Galil 50 RND Magazine,110,,Galil,50,yes
+Magazine,GGX 17 RND Magazine,30,,GGX 17;GGX 18,17,yes
+Magazine,GGX 33 RND Magazine,70,,GGX 17;GGX 18,33,yes
+Magazine,GGX 50 RND Drum Magazine,110,,GGX 17;GGX 18,50,yes
+Magazine,M14 10 RND Magazine,60,,M14,10,yes
+Magazine,M14 20 RND Magazine,110,,M14,20,yes
+Magazine,M14 30 RND Magazine,180,,M14,30,yes
+Magazine,M1911 10 RND Magazine,35,,M1911,10,yes
+Magazine,M1911 7 RND Magazine,20,,M1911,7,yes
+Magazine,M249 100 RND Fabric Magazine,200,,M249 SAW,100,yes
+Magazine,M249 200 RND Box,250,,M249 SAW,200,yes
+Magazine,MK22 10 RND Magazine,60,,MK22,10,yes
+Magazine,MK22 5 RND Magazine,30,,MK22,5,yes
+Magazine,MP5 20 RND Magazine,70,,MP5,20,yes
+Magazine,MP5 30 RND Magazine,100,,MP5,30,yes
+Magazine,MP5 50 RND Drum Magazine,230,,MP5,50,yes
+Magazine,PKM 100 RND Box,100,,PKM,100,yes
+Magazine,PP-19 50 RND Vityaz Drum Magazine,200,,PP-19 Vityaz,50,yes
+Magazine,PP-19 Bizon 53 RND Magazine,200,,PP-19 Bizon,53,yes
+Magazine,PP-19 Vityaz 10 RND Magazine,25,,PP-19 Vityaz,10,yes
+Magazine,PP-19 Vityaz 30 RND Magazine,100,,PP-19 Vityaz,30,yes
+Magazine,STANAG 20 RND Magazine,10,,Faction starter rifle;A-91;Bushmaster M17S;KH-2002;M249 SAW;M4;T-21,20,yes
+Magazine,STANAG 30 RND Magazine,55,,Faction starter rifle;A-91;Bushmaster M17S;KH-2002;M249 SAW;M4;T-21,30,yes
+Magazine,STANAG 60 RND Magazine,180,,Faction starter rifle;A-91;Bushmaster M17S;KH-2002;M249 SAW;M4;T-21,60,yes
+Magazine,Super-45 13 RND Magazine,30,,Super-45,13,yes
+Magazine,Super-45 30 RND Magazine,80,,Super-45,30,yes
+Magazine,Super-45 40 RND Drum Magazine,280,,Super-45,40,yes
+Magazine,SV98 10 RND Magazine,40,,SV98,10,yes
+Magazine,SVD 10 RND Magazine,40,,SVD,10,yes
+Magazine,SVD 5 RND Magazine,20,,SVD,5,yes
+Magazine,TCX-SPR 28 RND Magazine,50,,TCX-SPR,28,yes
+Optic,2.5x Combat Optic,690,,AK74;AMP-9;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;MP5;PKM;PP-19 Bizon;PP-19 Vityaz;SKS;SV98;SVD;Scout Rifle TD;Super-45;T-21;TCX-SPR,1,yes
+Optic,3x Tactical Prism Scope,740,,AK74;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;PKM;SKS;SV98;SVD;Scout Rifle TD;T-21;TCX-SPR,1,yes
+Optic,3x-6x LPVO Short Dot,860,,AMR 50;M14;MK22;SKS;SV98;SVD;Scout Rifle TD,1,yes
+Optic,4x Combat Prism Scope with Reflex,880,,AK74;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;PKM;SKS;SV98;SVD;Scout Rifle TD;T-21;TCX-SPR,1,yes
+Optic,6-10x Scope MOA,1050,,AMR 50;M14;MK22;SKS;SV98;SVD;Scout Rifle TD,1,yes
+Optic,6-10x Scope MRAD,1200,,AMR 50;M14;MK22;SKS;SV98;SVD;Scout Rifle TD,1,yes
+Optic,6x Marksman Scope + Reflex,1650,,AMR 50;M14;MK22;SKS;SV98;SVD;Scout Rifle TD,1,yes
+Optic,6x Precision Rifle Scope,680,,AMR 50;M14;MK22;SKS;SV98;SVD;Scout Rifle TD,1,yes
+Optic,Compact P-1 Red Dot,480,,AK74;AMP-9;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M4;M500;MK22;MP5;PKM;PP-19 Bizon;PP-19 Vityaz;SKS;SV98;SVD;Scout Rifle TD;Super-45;T-21;TCX-SPR,1,yes
+Optic,Compact T-2 Red Dot,340,,AK74;AMP-9;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;MP5;PKM;PP-19 Bizon;PP-19 Vityaz;SKS;SV98;SVD;Scout Rifle TD;Super-45;T-21;TCX-SPR,1,yes
+Optic,CQ-2x Prism Combat Scope,640,,AK74;AMP-9;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;MP5;PKM;PP-19 Bizon;PP-19 Vityaz;SKS;SV98;SVD;Scout Rifle TD;Super-45;T-21;TCX-SPR,1,yes
+Optic,Four Reticle Reflex,580,,AK74;AMP-9;AMR 50;BMR-308;Deagle;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;MP5;PKM;PP-19 Bizon;PP-19 Vityaz;SKS;SV98;SVD;Scout Rifle TD;Super-45;T-21;TCX-SPR,1,yes
+Optic,Frontier 2.5x-10x Precision Scope,1800,,AMR 50;M14;MK22;SKS;SV98;SVD;Scout Rifle TD,1,yes
+Optic,Holographic Sight,620,,AK74;AMP-9;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;MP5;PKM;PP-19 Bizon;PP-19 Vityaz;SKS;SV98;SVD;Scout Rifle TD;Super-45;T-21;TCX-SPR,1,yes
+Optic,Kobra Reflex,520,,AK74;AMP-9;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;MP5;PKM;PP-19 Bizon;PP-19 Vityaz;SKS;SV98;SVD;Scout Rifle TD;Super-45;T-21;TCX-SPR,1,yes
+Optic,Leatherwood ART II,950,,M14,1,yes
+Optic,Mini Reflex Sight,200,,GGX 18,1,yes
+Optic,OKP 7 Reflex,840,,AK74;AMP-9;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M4;M500;MK22;MP5;PKM;PP-19 Bizon;PP-19 Vityaz;SKS;SV98;SVD;Scout Rifle TD;Super-45;T-21;TCX-SPR,1,yes
+Optic,PGO-7,850,,RPG-7,1,yes
+Optic,PU 91/30 Scope,780,,Mosin Nagant,1,yes
+Optic,Spectr 4x,800,,AK74;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;PKM;SKS;SV98;SVD;Scout Rifle TD;T-21;TCX-SPR,1,yes
+Optic,Spitfire 3X,790,,AK74;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;PKM;SKS;SV98;SVD;Scout Rifle TD;T-21;TCX-SPR,1,yes
+Optic,Tricon 1.5x Compact Prism Scope,650,,AK74;AMP-9;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M249 SAW;M4;M500;MK22;MP5;PKM;PP-19 Bizon;PP-19 Vityaz;SKS;SV98;SVD;Scout Rifle TD;Super-45;T-21;TCX-SPR,1,yes
+Optic,Vektor Frenix-X Micro Reflex Sight,820,,AK74;AMP-9;AMR 50;BMR-308;Evo-3 Ultra;FAL;Galil;M14;M4;M500;MK22;MP5;PKM;PP-19 Bizon;PP-19 Vityaz;SKS;SV98;SVD;Scout Rifle TD;Super-45;T-21;TCX-SPR,1,yes
+Grip,45-degree Angled Foregrip,640,,AK74;AMP-9;BMR-308;Evo-3 Ultra;FAL;Galil;M249 SAW;M4;M500;MP5;PP-19 Vityaz;Super-45;T-21;TCX-SPR,1,yes
+Grip,AFG Angled Foregrip,800,,AK74;AMP-9;BMR-308;Evo-3 Ultra;FAL;Galil;M249 SAW;M4;M500;MP5;PP-19 Vityaz;Super-45;T-21;TCX-SPR,1,yes
+Grip,CQR Tactical Front Rail Grip,950,,AK74;Evo-3 Ultra;FAL;Galil;M249 SAW;M4;M500,1,yes
+Grip,Evo-3 Ultra Bipod,1450,,Evo-3 Ultra,1,yes
+Grip,Hybrid Grip Pod,1500,,AK74;AMP-9;Evo-3 Ultra;FAL;Galil;M249 SAW;M4;MP5;PP-19 Vityaz;Super-45;T-21;TCX-SPR,1,yes
+Grip,M14 Bipod,1480,,M14,1,yes
+Grip,M249 Bipod,1050,,M249 SAW,1,yes
+Grip,Mini Angled Foregrip,680,,AK74;AMP-9;BMR-308;Evo-3 Ultra;FAL;Galil;M249 SAW;M4;M500;MP5;PP-19 Vityaz;Super-45;T-21;TCX-SPR,1,yes
+Grip,PKM Bipod,1350,,PKM,1,yes
+Grip,Pro Tilt Bipod,1400,,AMR 50;BMR-308;MK22,1,yes
+Grip,RK6 Tactical Foregrip,380,,AK74;AMP-9;BMR-308;Evo-3 Ultra;FAL;Galil;M249 SAW;M4;M500;MP5;PP-19 Vityaz;Super-45;T-21;TCX-SPR,1,yes
+Grip,Rubberized Ergonomic Foregrip,540,,AK74;AMP-9;BMR-308;Evo-3 Ultra;FAL;Galil;M249 SAW;M4;M500;MP5;PP-19 Vityaz;Super-45;T-21;TCX-SPR,1,yes
+Grip,RVG Vertical Foregrip,720,,AK74;AMP-9;BMR-308;Evo-3 Ultra;FAL;Galil;M249 SAW;M4;M500;MP5;PP-19 Vityaz;Super-45;T-21;TCX-SPR,1,yes
+Grip,Shift Foregrip,840,,AK74;AMP-9;BMR-308;Evo-3 Ultra;FAL;Galil;M249 SAW;M4;M500;MP5;PP-19 Vityaz;Super-45;T-21;TCX-SPR,1,yes
+Grip,SKS Bipod,810,,SKS,1,yes
+Grip,SV98 Bipod,1250,,SV98,1,yes
+Grip,SVD Bipod,1120,,SVD,1,yes
+Grip,TDG Vertical Foregrip,820,,AK74;AMP-9;BMR-308;Evo-3 Ultra;FAL;Galil;M249 SAW;M4;M500;MP5;PP-19 Vityaz;Super-45;T-21;TCX-SPR,1,yes
+Muzzle,.30 Cal SS Phosphate Muzzle Brake,950,,M14,1,yes
+Muzzle,.30 Cal Steel Black Flash Hider,730,,M14,1,yes
+Muzzle,.45 ACP Pistol Compensator,990,,M1911,1,yes
+Muzzle,.50 Cal Heavy Suppressor,1250,,AMR 50,1,yes
+Muzzle,12 Gauge Suppressor,1170,,M500,1,yes
+Muzzle,3 Prong Flash Hider,820,,Galil;M249 SAW;M4;T-21,1,yes
+Muzzle,3-Chamber Brake,1000,,Galil;M249 SAW;M4;T-21,1,yes
+Muzzle,AMP-9 9x19 Suppressor,1110,,AMP-9,1,yes
+Muzzle,AMP-9 Tactical Flash Hider,550,,AMP-9,1,yes
+Muzzle,AMR 50 Cal Muzzle Brake,1380,,AMR 50,1,yes
+Muzzle,AR Multi-Caliber Suppressor,1200,,FAL;Galil;M249 SAW;M4;T-21,1,yes
+Muzzle,Ballista Brake,380,,AK74;AMP-9;GGX 17;GGX 18;Galil;M4;MP5;PP-19 Bizon;PP-19 Vityaz;T-21,1,yes
+Muzzle,Birdcage Flash Hider,600,,AK74,1,yes
+Muzzle,BMR-308 Flash Hider,930,,BMR-308,1,yes
+Muzzle,BMR-308 Suppressor,1080,,BMR-308,1,yes
+Muzzle,Clutch Lok Muzzle Brake,1100,,TCX-SPR,1,yes
+Muzzle,Constrictor Brake,760,,BMR-308;Evo-3 Ultra;FAL;MK22;Mosin Nagant;PKM;SKS;SV98;TCX-SPR,1,yes
+Muzzle,CQB 74 Brake,680,,AK74,1,yes
+Muzzle,Cross Rifle Muzzle Brake,780,,TCX-SPR,1,yes
+Muzzle,Deadeye Flash Hider,400,,BMR-308;Evo-3 Ultra;FAL;MK22;Mosin Nagant;PKM;SKS;SV98;SVD;Scout Rifle TD;TCX-SPR,1,yes
+Muzzle,DTK-1 Brake,810,,SKS,1,yes
+Muzzle,Dual Port Brake,720,,AMP-9;GGX 17;GGX 18;MP5;PP-19 Bizon;PP-19 Vityaz,1,yes
+Muzzle,Eclipse Flash Hider,580,,AMP-9;GGX 17;GGX 18;MP5;PP-19 Bizon;PP-19 Vityaz,1,yes
+Muzzle,Flow-Through .308 Suppressor,1020,,MK22,1,yes
+Muzzle,Full Choke,1150,,M500,1,yes
+Muzzle,Ghost LITE Muzzle Brake,970,,Super-45,1,yes
+Muzzle,GOL Multi-Caliber Suppressor,1450,,AMR 50;BMR-308;MK22;Mosin Nagant;SKS;SV98;SVD,1,yes
+Muzzle,Hexagon 762 Suppressor,1180,,Mosin Nagant;PKM;SKS;SV98;SVD,1,yes
+Muzzle,Hexagon Brake,350,,Galil;M4;T-21,1,yes
+Muzzle,Improved Cylinder Choke,540,,M500,1,yes
+Muzzle,M500 Sabre Brake,740,,M500,1,yes
+Muzzle,Orpheus Max Brake,980,,M249 SAW;PKM,1,yes
+Muzzle,PBS-4 Suppressor,1260,,AK74,1,yes
+Muzzle,PP-19 Vityaz Flash Hider,750,,PP-19 Vityaz,1,yes
+Muzzle,PP-19-01 Vityaz 9x19 Suppressor,1290,,PP-19 Vityaz,1,yes
+Muzzle,QD-5 Suppressor,1130,,MP5,1,yes
+Muzzle,RC-556 Suppressor,1310,,Galil;M249 SAW;M4;T-21,1,yes
+Muzzle,SG Multi-Caliber Suppressor,1090,,AMP-9;GGX 17;GGX 18;M1911;MP5;PP-19 Bizon;PP-19 Vityaz;Super-45,1,yes
+Muzzle,SL7i-BL Suppressor,1400,,Evo-3 Ultra,1,yes
+Muzzle,Slicktap Brake,940,,SKS,1,yes
+Muzzle,Slotted Flash Hider,840,,PKM,1,yes
+Muzzle,SRD762TI-QD,1350,,TCX-SPR,1,yes
+Muzzle,SRVV Brake,1330,,Mosin Nagant;PKM;SV98;SVD,1,yes
+Muzzle,STRELIX Suppressor,1000,,Scout Rifle TD,1,yes
+Muzzle,Super-45 Flash Hider,860,,Super-45,1,yes
+Muzzle,SVD 7.62x54R Brake,650,,SVD,1,yes
+Muzzle,TGP-A Suppressor 5.45,1160,,AK74,1,yes
+Muzzle,Three Port Brake,1040,,BMR-308;Evo-3 Ultra;FAL;MK22;TCX-SPR,1,yes
+Muzzle,TopComp Brake,770,,Galil;M249 SAW;M4;T-21,1,yes
+Muzzle,Tread Brake,620,,M249 SAW,1,yes
+Ammo,5.56x45mm standard (FMJ),15,5.56x45mm,,10,yes
+Ammo,5.45x39mm standard (FMJ),15,5.45x39mm,,10,yes
+Ammo,7.62x39mm standard (FMJ),40,7.62x39mm,,10,yes
+Ammo,308 Win standard (FMJ),40,308 Win,,10,yes
+Ammo,7.62x54mm standard (FMJ),30,7.62x54mm,,5,yes
+Ammo,9x19mm standard (FMJ),10,9x19mm,,10,yes
+Ammo,45 ACP standard (FMJ),10,45 ACP,,10,yes
+Ammo,.50 AE standard (FMJ),20,50 AE,,5,yes
+Ammo,.45 Colt standard (FMJ),33,45 Colt,,6,yes
+Ammo,12 gauge buckshot,60,12 gauge,,6,yes
+Armor,Level 1 Armor,400,,,1,yes
+Armor,Level 2 Armor,1000,,,1,yes
+Helmet,Level 1 Helmet,200,,,1,yes
+Helmet,Level 2 Helmet,500,,,1,yes
+Vest,Small Tac Vest,100,,,1,yes
+Vest,Medium Tac Vest,250,,,1,yes
+Backpack,Scout Backpack,350,,,1,yes
+Backpack,Field Backpack,650,,,1,yes
+Backpack,Operator Backpack,800,,,1,yes
+Healing,Bandage,180,,,1,yes
+Healing,Individual First Aid Kit,750,,,1,yes
+Revive,Emergency Resuscitator,0,,,1,yes
+Revive,Field Resuscitator,425,,,1,yes
+Medic,Medical Bag,1800,,,1,yes
+Medic,Defibrillator,1600,,,1,yes
+Medic,Battery,150,,,1,yes
+Throwable,M18 Smoke Grenade: White,100,,,1,yes
+Throwable,M18 Smoke Grenade: Black,100,,,1,yes
+Throwable,M67 Frag Grenade,200,,,1,yes
+Throwable,Molotov,240,,,1,yes
+Utility,Binoculars,180,,,1,yes
+Utility,Range Finder,1450,,,1,yes
+Utility,Small Hammer,100,,,1,yes
+Utility,Medium Hammer,800,,,1,yes
