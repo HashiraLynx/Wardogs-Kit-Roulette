@@ -1,0 +1,64 @@
+name: Publish approved release bundle
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'release/Wardogs_GitHub_Release.zip'
+      - '.github/workflows/publish-release.yml'
+permissions:
+  contents: write
+concurrency:
+  group: publish-release-bundle
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate package and manifest
+        id: prepare
+        run: |
+          python3 - <<'PY'
+          import hashlib, os, pathlib, re, zipfile
+          output = pathlib.Path('publish-assets')
+          output.mkdir()
+          with zipfile.ZipFile('release/Wardogs_GitHub_Release.zip') as z:
+              manifest = z.read('Wardogs_Release.txt').decode('ascii').splitlines()
+              assert len(manifest) == 4 and manifest[0] == 'WARDOGS_RELEASE_V1'
+              fields = dict(line.split('=', 1) for line in manifest[1:])
+              version = fields['version']
+              assert re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', version)
+              exe = z.read('Wardogs_Kit_Roulette.exe')
+              assert exe[:2] == b'MZ'
+              assert len(exe) == int(fields['size'])
+              assert hashlib.sha256(exe).hexdigest() == fields['sha256']
+              assets = ['Wardogs_Kit_Roulette.exe', 'Wardogs_Release.txt',
+                        'Wardogs_Kit_Downloader.exe', f'Wardogs_Source_v{version}.zip',
+                        'RELEASE_NOTES.md']
+              for asset in assets:
+                  (output / asset).write_bytes(z.read(asset))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write(f'version={version}\n')
+          PY
+      - name: Publish verified files without running them
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_VERSION: ${{ steps.prepare.outputs.version }}
+        run: |
+          set -eu
+          tag="v${RELEASE_VERSION}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists; refusing to replace it."
+            exit 1
+          fi
+          gh release create "$tag" \
+            publish-assets/Wardogs_Kit_Roulette.exe \
+            publish-assets/Wardogs_Release.txt \
+            publish-assets/Wardogs_Kit_Downloader.exe \
+            "publish-assets/Wardogs_Source_${tag}.zip" \
+            --target "$GITHUB_SHA" \
+            --title "Wardogs Kit Roulette $tag" \
+            --notes-file publish-assets/RELEASE_NOTES.md \
+            --latest
